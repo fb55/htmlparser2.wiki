@@ -66,6 +66,7 @@ The following HTML is used:
 		type: 'text'
 	}]
 
+
 ###Example: false
 
 	[{
