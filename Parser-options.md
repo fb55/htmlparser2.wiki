@@ -1,6 +1,13 @@
 ##Usage
 	var Parser = new htmlparser.Parser(handler, options);
 
+##Events
+*onopentag(name, attributes),
+*onclosetag(name),
+*ontext(text),
+*onprocessinginstruction(name, text),
+*oncomment(text)
+
 ##Methods
 ###write
 Alias: `parseChunk`
