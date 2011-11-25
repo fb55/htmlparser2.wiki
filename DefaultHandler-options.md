@@ -1,9 +1,9 @@
-###Usage
+##Usage
 	var handler = new htmlparser.DefaultHandler(function (error) {...}, {
 		ignoreWhitespace: true
 	});
 	
-###Option: ignoreWhitespace
+##Option: ignoreWhitespace
 Indicates whether the DOM should exclude text nodes that consists solely of whitespace. The default value is "false". 
 
 The following HTML will be used:
@@ -12,7 +12,7 @@ The following HTML will be used:
 		<br>this is the text
 	<font>
 
-####Example: true
+###Example: true
 
 	[{
 		type: 'tag',
@@ -29,7 +29,7 @@ The following HTML will be used:
 		}]
 	}]
 
-####Example: false
+###Example: false
 
 	[{
 		type: 'tag',
@@ -49,14 +49,14 @@ The following HTML will be used:
 		}]
 	}]
 
-###Option: enforceEmptyTags
+##Option: enforceEmptyTags
 Indicates whether the DOM should prevent children on tags marked as empty in the HTML spec. Typically this should be set to "true" HTML parsing and "false" for XML parsing. The default value is "true".
 
 The following HTML is used:
 
 	<link>text</link>
 
-####Example: true
+###Example: true
 
 	[{
 		type: 'tag',
@@ -66,7 +66,7 @@ The following HTML is used:
 		type: 'text'
 	}]
 
-####Example: false
+###Example: false
 
 	[{
 		type: 'tag',
