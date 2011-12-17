@@ -1,5 +1,8 @@
 ##Usage
-	var Parser = new htmlparser.Parser(handler, options);
+
+```javascript
+var Parser = new htmlparser.Parser(handler, options);
+```
 
 ##Events
 * onopentag(name, attributes),
