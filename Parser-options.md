@@ -4,6 +4,15 @@
 var Parser = new htmlparser.Parser(<obj> handler[, <obj> options]);
 ```
 
+##Streaming To Parser
+```javascript
+while (...) {
+    ...
+    parser.write(chunk);
+}
+parser.done();
+```
+
 ##Events
 
 Names for the keys of the handler object. Only functions are valid values (the parser will break otherwise).
