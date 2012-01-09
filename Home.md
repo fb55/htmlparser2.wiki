@@ -1,11 +1,6 @@
 Welcome to the node-htmlparser wiki!
 
-DefaultHandler options
-======================
+## Contents
 
-Doc are available [here](https://github.com/FB55/node-htmlparser/wiki/DefaultHandler-options).
-
-Parser options
-==============
-
-Doc are available [here](https://github.com/FB55/node-htmlparser/wiki/Parser-options).
+* [DefaultHandler options](https://github.com/FB55/node-htmlparser/wiki/DefaultHandler-options)
+* [Parser options](https://github.com/FB55/node-htmlparser/wiki/Parser-options)
