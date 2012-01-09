@@ -1,6 +1,6 @@
-Welcome to the node-htmlparser wiki!
+Welcome to the `htmlparser2` wiki!
 
 ## Contents
 
-* [DefaultHandler options](https://github.com/FB55/node-htmlparser/wiki/DefaultHandler-options)
 * [Parser options](https://github.com/FB55/node-htmlparser/wiki/Parser-options)
+* [DOMHandler](https://github.com/FB55/node-htmlparser/wiki/DOMHandler) (an overview)
