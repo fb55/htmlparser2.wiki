@@ -3,4 +3,4 @@ Welcome to the `htmlparser2` wiki!
 ## Contents
 
 * [Parser options](https://github.com/FB55/node-htmlparser/wiki/Parser-options)
-* [DOMHandler](https://github.com/FB55/node-htmlparser/wiki/DOMHandler) (an overview)
+* [DomHandler](https://github.com/FB55/node-htmlparser/wiki/DOMHandler) (an overview)
