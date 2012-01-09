@@ -1,9 +1,8 @@
-
 The DOM handler (formally known as DefaultHandler) creates a tree containing all nodes of a page. The tree may be manipulated using the DOMUtils library.
 
 ##Usage
 ```javascript
-var handler = new DOMHandler([ <func> callback(err, dom), ] [ <obj> options ]);
+var handler = new DomHandler([ <func> callback(err, dom), ] [ <obj> options ]);
 // var parser = new Parser(handler[, options]);
 ```
 
