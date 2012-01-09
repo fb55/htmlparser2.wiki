@@ -44,7 +44,9 @@ Resets buffer & stack, calls `onreset`.
 Resets the parser, parses the data & calls `end`.
 
 ##Option: xmlMode
-Indicates whether `<script>` and `<style>` tags should get special treatment. If false, their content will be text only. For RSS feeds and other XML content (not HTML), set this to true. Default: false.
+Indicates whether special tags (`<script>` and `<style>`) should get special treatment and if "empty" tags (eg. `<br>`) can have children. If false, the content of special tags will be text only.
+
+For feeds and other XML content (documents that don't consist of HTML), set this to true. Default: false.
 
 ##Option: lowerCaseTags
 If set to true, all tags will be lowercased. This has noticeable impact on speed, so it defaults to false.
