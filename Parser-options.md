@@ -8,18 +8,18 @@ var Parser = new htmlparser.Parser(<obj> handler[, <obj> options]);
 
 Names for the keys of the handler object. Only functions are valid values (the parser will break otherwise).
 
-* onopentag(<str> name, <obj> attributes)
-* onopentagname(<str> name)
-* onattribute(<str> name, <str> value)
-* ontext(<str> text)
-* onclosetag(<str> name)
-* onprocessinginstruction(<str> name, <str> data)
-* oncomment(<str> data)
-* oncommentend()
-* oncdatastart()
-* oncdataend()
-* onerror(<err> error)
-* onreset()
+* `onopentag(<str> name, <obj> attributes)`
+* `onopentagname(<str> name)`
+* `onattribute(<str> name, <str> value)`
+* `ontext(<str> text)`
+* `onclosetag(<str> name)`
+* `onprocessinginstruction(<str> name, <str> data)`
+* `oncomment(<str> data)`
+* `oncommentend()`
+* `oncdatastart()`
+* `oncdataend()`
+* `onerror(<err> error)`
+* `onreset()`
 
 ##Methods
 ###write (alias: `parseChunk`)
