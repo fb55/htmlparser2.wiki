@@ -95,38 +95,3 @@ The following HTML will be used:
     }]
 }]
 ```
-
-##Option: enforceEmptyTags
-Indicates whether the DOM should prevent children on tags marked as empty in the HTML spec. Typically this should be set to "true" HTML parsing and "false" for XML parsing. The default value is "true".
-
-The following HTML is used:
-
-```html
-<link>text</link>
-```
-
-###Example: true
-
-```javascript
-[{
-    type: 'tag',
-    name: 'link'
-}, {
-    data: 'text',
-    type: 'text'
-}]
-```
-
-
-###Example: false
-
-```javascript
-[{
-    type: 'tag',
-    name: 'link',
-    children: [{
-    	data: 'text',
-    	type: 'text'
-    }]
-}]
-```
