@@ -5,11 +5,8 @@ The current DOM is heavier than it needs to be. In most cases, comments, process
 
 The DomUtils are also not as fast as they could. Eg. IDs could be cached - the performance benefit for selecting IDs would be gigantic (we would have to check a single object instead of the whole tree!).
 
-##A proxy handler
-Sometimes, a user might want to filter the information he gets. This handler would simply duplicate all events. Other handlers might inherit from it.
-
 ##A selector handler
-Often, just small portions of a page are needed. This handler would check every element that gets emitted and would call a callback when it's matched. Then, the user may assign callbacks. The handler should inherit from the proxy handler above.
+Often, just small portions of a page are needed. This handler would check every element that gets emitted and would call a callback when it's matched. Then, the user may assign callbacks. The handler should inherit from the proxy handler.
 
 The check should be based on functions, as the ones [fb55/CSSselect](https://github.com/FB55/CSSselect) returns.
 
