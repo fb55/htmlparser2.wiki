@@ -29,6 +29,7 @@ Names for the keys of the handler object. Only functions are valid values (the p
 * `oncdataend()`
 * `onerror(<err> error)`
 * `onreset()`
+* `onend()`
 
 ##Methods
 ###write (alias: `parseChunk`)
