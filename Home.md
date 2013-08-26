@@ -2,4 +2,4 @@ Welcome to the `htmlparser2` wiki!
 
 ## Contents
 
-* [Parser options](https://github.com/FB55/node-htmlparser/wiki/Parser-options)
+* [Parser options](https://github.com/FB55/htmlparser2/wiki/Parser-options)
