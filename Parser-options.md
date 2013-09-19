@@ -51,3 +51,6 @@ For feeds and other XML content (documents that don't consist of HTML), set this
 
 ##Option: lowerCaseTags
 If set to true, all tags will be lowercased. This has noticeable impact on speed, so it defaults to false.
+
+##Option: lowerCaseAttributeNames
+If set to true, all attribute names will be lowercased. This has noticeable impact on speed, so it defaults to false.
