@@ -4,13 +4,13 @@
 var Parser = new htmlparser.Parser(<obj> handler[, <obj> options]);
 ```
 
-##Streaming To Parser
+##Streaming
 ```javascript
 while (...) {
     ...
     parser.write(chunk);
 }
-parser.done();
+parser.end();
 ```
 
 ##Events
