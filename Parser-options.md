@@ -54,3 +54,9 @@ If set to true, all tags will be lowercased. This has noticeable impact on speed
 
 ##Option: lowerCaseAttributeNames
 If set to true, all attribute names will be lowercased. This has noticeable impact on speed, so it defaults to false.
+
+##Option: recognizeCDATA
+If set to true, CDATA sections will be recognized as text even if the `xmlMode` option is not enabled. NOTE: If `xmlMode` is set to `true` then CDATA sections will always be recognized as text.
+
+##Option: recognizeSelfClosing
+If set to true, self-closing tags will trigger the `onclosetag` event even if `xmlMode` is not set to `true`. NOTE: If `xmlMode` is set to `true` then self-closing tags will always be recognized.
