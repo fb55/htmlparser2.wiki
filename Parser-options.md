@@ -15,6 +15,7 @@ parser.end();
 
 __Note:__ It is recommended to always pass the `decodeEntities` option (as described below) to the constructor; see [#105](https://github.com/fb55/htmlparser2/issues/105) for a potential issue.
 
+__Note:__ When streaming non ASCII data, make sure to use a [StringDecoder](https://nodejs.org/api/string_decoder.html) in order to prevent certain non ASCII characters from being [chopped appart](https://github.com/fb55/htmlparser2/pull/128).  
 ##Events
 
 Names for the keys of the handler object. Only functions are valid values (the parser will break otherwise).
