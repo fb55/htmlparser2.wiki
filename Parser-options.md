@@ -1,7 +1,7 @@
 ## Usage
 
 ```javascript
-var Parser = new htmlparser.Parser(<obj> handler[, <obj> options]);
+var Parser = new htmlparser.Parser(<obj> handler,[<obj> options]);
 ```
 
 ## Streaming
