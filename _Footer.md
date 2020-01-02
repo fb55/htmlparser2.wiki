@@ -1,1 +1,1 @@
-this is a custom footer <p> test </>
+this is a custom footer
