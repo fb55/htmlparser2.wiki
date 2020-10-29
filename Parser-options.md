@@ -53,7 +53,7 @@ Indicates whether special tags (`<script>` and `<style>`) should get special tre
 For feeds and other XML content (documents that don't consist of HTML), set this to true. Default: false.
 
 ## Option: decodeEntities
-If set to true, entities within the document will be decoded. Defaults to false.
+If set to true, entities within the document will be decoded. Defaults to true.
 
 ## Option: lowerCaseTags
 If set to true, all tags will be lowercased. If `xmlMode` is disabled, this defaults to true.
