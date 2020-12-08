@@ -1,21 +1,21 @@
 ## Usage
 
 ```javascript
-var parser = new htmlparser.Parser(<obj> handler,[<obj> options]);
+const parser = new htmlparser.Parser(handler /*: Object */, options /*?: Object */);
 ```
 
 ## Streaming
 ```javascript
-while (...) {
-    ...
-    parser.write(chunk);
-}
+parser.write(chunk);
+// ...
+parser.write(chunk);
+/ ...
 parser.end();
 ```
 
-__Note:__ It is recommended to always pass the `decodeEntities` option (as described below) to the constructor; see [#105](https://github.com/fb55/htmlparser2/issues/105) for a potential issue.
+__Note:__ It is recommended to never disable the `decodeEntities` option (as described below) to the constructor; see [#105](https://github.com/fb55/htmlparser2/issues/105) for a potential issue.
 
-__Note:__ When streaming non ASCII data, make sure to use a [StringDecoder](https://nodejs.org/api/string_decoder.html) in order to prevent certain non ASCII characters from being [chopped apart](https://github.com/fb55/htmlparser2/pull/128).  
+__Note:__ When streaming non-ASCII data, make sure to use a [StringDecoder](https://nodejs.org/api/string_decoder.html) in order to prevent certain non ASCII characters from being [chopped apart](https://github.com/fb55/htmlparser2/pull/128).  
 ## Events
 
 Names for the keys of the handler object. Only functions are valid values (the parser will break otherwise).
