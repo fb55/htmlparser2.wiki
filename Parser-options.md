@@ -59,7 +59,7 @@ If set to true, entities within the document will be decoded. Defaults to true.
 If set to true, all tags will be lowercased. If `xmlMode` is disabled, this defaults to true.
 
 ## Option: lowerCaseAttributeNames
-If set to true, all attribute names will be lowercased. This has noticeable impact on speed, so it defaults to false.
+If set to true, all attribute names will be lowercased. If `xmlMode` is disabled, this defaults to true.
 
 ## Option: recognizeCDATA
 If set to true, CDATA sections will be recognized as text even if the `xmlMode` option is not enabled. NOTE: If `xmlMode` is set to `true` then CDATA sections will always be recognized as text.
