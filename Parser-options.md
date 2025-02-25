@@ -20,9 +20,10 @@ __Note:__ When streaming non-ASCII data, make sure to use a [StringDecoder](http
 
 Names for the keys of the handler object. Only functions are valid values (the parser will break otherwise).
 
+* `onparserinit(parser /*: Parser */)`
 * `onopentag(name /*: string */, attributes /*: { [attributeName: string]: string } */)`
 * `onopentagname(name /*: string */)`
-* `onattribute(name /*: string */, value /*: string */)`
+* `onattribute(name /*: string */, value /*: string */, quote /*?: string | undefined | null */)`
 * `ontext(text /*: string */)`
 * `onclosetag(name /*: string */)`
 * `onprocessinginstruction(name /*: string */, data /*: string */)`
